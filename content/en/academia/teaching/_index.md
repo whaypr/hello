@@ -7,6 +7,14 @@ Courses I've been teaching and helping with.
 <!--more-->
 
 {{< card >}}
+## NI-VOL: Voting Theory
+
+Tutor · Master's · [CTU FIT](https://fit.cvut.cz/en) · [Syllabus](https://bilakniha.cvut.cz/en/predmet7428106.html)
+
+- Spring 2027 – TBA
+{{< /card >}}
+
+{{< card >}}
 ## NI-ATH: Algorithmic Game Theory
 
 Tutor · Master's · [CTU FIT](https://fit.cvut.cz/en) · [Syllabus](https://bilakniha.cvut.cz/en/predmet6158006.html)

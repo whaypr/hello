@@ -36,7 +36,7 @@ So far I have:
 - played a small role in a short play ([link](https://www.mlp.cz/cz/akce/vs-divadelni-soubory-comica-economica-difadlo/12692)) by Kristýna and Jana again,
 - taken part in two public improv workshops and many improv sessions at our regular meetings.
 
-After years of helping student theatre behind the scenes as a [light technician in high school](/me/communities/#light-technician-for-the-high-school-theatre), it is nice to experience it from the other side.
+After years of helping a theatre behind the scenes as a [light technician in high school](/me/communities/#high-school-theatre), it feels great to experience it from the other side of the stage.
 
 ---
 
@@ -86,7 +86,7 @@ One of the kids, [Kuba Kojzar](https://www.instagram.com/_kojzy_/), who had not 
 
 ---
 
-### Light technician for the high school theatre
+### High school theatre
 
 At high school, a friend and I helped our school theatre club as light technicians, effectively being part of the theatre community without having to go on stage :)
 
